@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.datafocal/datafocal",
+  "description": "Hosted observability for production logs, request traces, and AI coding agent spend. Start free at app.datafocal.ai/signup.",
+  "version": "1.0.0",
+  "websiteUrl": "https://datafocal.ai/agents",
+  "repository": {
+    "url": "https://github.com/datafocal-ai/datafocal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://{workspace}.datafocal.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <mcp-token> created in app.datafocal.ai",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

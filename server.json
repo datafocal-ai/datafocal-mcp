@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.datafocal/datafocal",
+  "name": "io.github.datafocal-ai/datafocal-mcp",
   "description": "Hosted observability for production logs, request traces, and AI coding agent spend.",
   "version": "1.0.0",
   "websiteUrl": "https://datafocal.ai/agents",

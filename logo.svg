@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <g stroke="#94b8b2" stroke-width="2.2" stroke-linecap="round">
+    <line x1="32" y1="32" x2="14" y2="14"/>
+    <line x1="32" y1="32" x2="50" y2="14"/>
+    <line x1="32" y1="32" x2="54" y2="34"/>
+    <line x1="32" y1="32" x2="48" y2="52"/>
+    <line x1="32" y1="32" x2="16" y2="50"/>
+    <line x1="32" y1="32" x2="10" y2="32"/>
+  </g>
+  <rect x="8" y="8" width="11" height="11" rx="3" fill="#14b8a6"/>
+  <rect x="45" y="8" width="11" height="11" rx="3" fill="#e5a024"/>
+  <rect x="49" y="28.5" width="10" height="10" rx="2.8" fill="#14b8a6"/>
+  <rect x="43" y="46" width="10" height="10" rx="2.8" fill="#14b8a6"/>
+  <rect x="10" y="45" width="11" height="11" rx="3" fill="#dc4c46"/>
+  <rect x="5" y="27" width="10" height="10" rx="2.8" fill="#cbd5e1"/>
+  <!-- Dartboard focal hub -->
+  <circle cx="32" cy="32" r="14" fill="#0f766e" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="32" cy="32" r="9" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-opacity="0.7"/>
+  <circle cx="32" cy="32" r="4.2" fill="#5eead4"/>
+</svg>

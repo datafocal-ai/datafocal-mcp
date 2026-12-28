@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="./logo.svg" alt="DataFocal logo" width="48" height="48" />
+</p>
+
 # DataFocal MCP Server
 
 Hosted observability for production logs, request traces, and AI coding agent spend—built for MCP clients.
